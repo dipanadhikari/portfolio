@@ -6,10 +6,11 @@ const experiences = [
     company: 'Costain Engineering & Construction Limited, SCS JV — HS2 project',
     period: 'October 2026 – Present',
     highlights: [
-      'Use a Total Station 16 to check excavation profiles, faces and sections, primary and secondary linings, and waterproofing work.',
-      'Inspect the east and west, up-line and down-line tunnels, and update the shift manager.',
+      'Use Total Station 16 and Amberg to check excavation profiles, faces and sections, primary and secondary linings, and waterproofing work.',
+      'Inspect the VRCB site at east and west up-line and down-line tunnels, and update the shift manager.',
       'Prepare daily reports and share ongoing work updates with the team through TPC software.',
-      'Update inspection check sheets in Zutec, uploading images as evidence of testing and inspection.',
+      'Conduct 3D scanning of tunnel sections.',
+      'Update check sheets in Zutuc software, uploading evidence of testing and inspection.',
       'Coordinate with the line manager, shift manager, shift engineer and section engineer to complete allocated tasks on time.',
     ],
   },
@@ -94,8 +95,8 @@ const skillGroups = [
     skills: ['Phase2', 'Dips', 'Slide', 'UnWedge', 'Rocscience software'],
   },
   {
-    title: 'Other Skills',
-    skills: ['Microsoft Office Package', 'Google Calendar', 'Outlook', 'GIS', 'Communication', 'Team Leadership'],
+    title: 'Office & Digital Tools',
+    skills: ['Microsoft Office (Intermediate)', 'Google Calendar', 'Outlook', 'GIS', 'Communication', 'Team Leadership'],
   },
 ];
 
