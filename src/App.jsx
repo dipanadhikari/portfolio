@@ -66,6 +66,24 @@ const experiences = [
   },
 ];
 
+const siteWork = [
+  {
+    role: 'Site Engineer',
+    company: 'AVIC KDN Airport Engineering Pvt. Ltd., Kathmandu',
+    images: [],
+  },
+  {
+    role: 'Team Leader',
+    company: 'Entegra Sources Engineering Service, Kathmandu',
+    images: [],
+  },
+  {
+    role: 'Supervisor/Assistant Leader',
+    company: 'Entegra Sources Engineering Service, Kathmandu',
+    images: [],
+  },
+];
+
 const skillGroups = [
   {
     title: 'Designing Software',
@@ -131,6 +149,7 @@ function App() {
           <div className="nav-links">
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
+            <a href="#site-work">Site Work</a>
             <a href="#education">Education</a>
             <a href="#skills">Skills</a>
           </div>
@@ -236,8 +255,39 @@ function App() {
           </div>
         </section>
 
+        <section className="site-work-section section-wrap" id="site-work">
+          <SectionHeading eyebrow="03 / PROJECT GALLERY" title="Site work.">
+            Selected work, organized by professional experience.
+          </SectionHeading>
+          <div className="site-work-list">
+            {siteWork.map((job, index) => (
+              <section className="site-work-group" key={`${job.role}-${job.company}`}>
+                <div className="site-work-heading">
+                  <span className="site-work-index">0{index + 1}</span>
+                  <div>
+                    <h3>{job.role}</h3>
+                    <p>{job.company}</p>
+                  </div>
+                </div>
+                {job.images.length > 0 ? (
+                  <div className="site-work-grid">
+                    {job.images.map((image) => (
+                      <figure className="site-work-item" key={`${image.src}-${image.caption}`}>
+                        <img src={image.src} alt={image.caption} loading="lazy" />
+                        <figcaption>{image.caption}</figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="site-work-empty">Project images coming soon.</p>
+                )}
+              </section>
+            ))}
+          </div>
+        </section>
+
         <section className="education-section section-wrap" id="education">
-          <SectionHeading eyebrow="03 / EDUCATION" title="Academic background." />
+          <SectionHeading eyebrow="04 / EDUCATION" title="Academic background." />
           <div className="education-grid">
             <article className="education-card current-education">
               <div className="education-topline"><span>2025–2026 · PLACEMENT ONGOING</span><span>POSTGRADUATE</span></div>
@@ -268,7 +318,7 @@ function App() {
 
         <section className="skills-section" id="skills">
           <div className="section-wrap">
-            <SectionHeading eyebrow="04 / TECHNICAL SKILLS" title="Core technical strengths." />
+            <SectionHeading eyebrow="05 / TECHNICAL SKILLS" title="Core technical strengths." />
             <div className="skills-grid">
               {skillGroups.map((group) => (
                 <article className="skill-card" key={group.title}>
@@ -285,7 +335,7 @@ function App() {
 
         <section className="credentials-section section-wrap">
           <div className="credentials-intro">
-            <SectionHeading eyebrow="05 / CERTIFICATIONS" title="Key skills, certifications and achievements." />
+            <SectionHeading eyebrow="06 / CERTIFICATIONS" title="Key skills, certifications and achievements." />
           </div>
           <ul className="credential-list">
             {certifications.map((item) => (
@@ -296,7 +346,7 @@ function App() {
 
         <section className="credentials-section section-wrap">
           <div className="credentials-intro">
-            <SectionHeading eyebrow="06 / OTHER SKILLS" title="Professional strengths." />
+            <SectionHeading eyebrow="07 / OTHER SKILLS" title="Professional strengths." />
           </div>
           <ul className="credential-list">
             {otherSkills.map((item) => (
@@ -307,7 +357,7 @@ function App() {
 
         <section className="credentials-section section-wrap">
           <div className="credentials-intro">
-            <SectionHeading eyebrow="07 / HOBBIES & INTERESTS" title="Teamwork beyond work." />
+            <SectionHeading eyebrow="08 / HOBBIES & INTERESTS" title="Teamwork beyond work." />
           </div>
           <p className="hobbies-copy">
             I play football and futsal regularly, competing in local events and informal matches with my community team. Participating in team sports has helped me develop excellent teamwork, communication, and leadership skills, which I use in my professional life.
@@ -317,7 +367,7 @@ function App() {
         <section className="contact-section" id="contact">
           <div className="section-wrap contact-inner">
             <div>
-              <span className="eyebrow">08 / CONTACT</span>
+              <span className="eyebrow">09 / CONTACT</span>
               <h2>Let&apos;s build something that lasts.</h2>
               <p>I am currently completing an industrial placement on HS2 with Costain, bringing practical site experience and a focus on sustainable engineering.</p>
               <a className="button button-light" href="mailto:dipanadhikari30@gmail.com">
