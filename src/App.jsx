@@ -8,9 +8,9 @@ const experiences = [
     highlights: [
       'Use Total Station 16 and Amberg to check excavation profiles, faces and sections, primary and secondary linings, and waterproofing work.',
       'Inspect the VRCB site at east and west up-line and down-line tunnels, and update the shift manager.',
-      'Prepare daily reports and share ongoing work updates with the team through TPC software.',
-      'Conduct 3D scanning of tunnel sections.',
-      'Update check sheets in Zutuc software, uploading evidence of testing and inspection.',
+      'Prepare daily reports and upload ongoing work updates to the team through TPC software.',
+      'Conduct 3D scanning of tunnel sections using Multi Station 16.',
+      'Update check sheets in Zutuc software by uploading evidence of testing and inspection.',
       'Coordinate with the line manager, shift manager, shift engineer and section engineer to complete allocated tasks on time.',
     ],
   },
@@ -68,6 +68,16 @@ const experiences = [
 ];
 
 const siteWork = [
+  {
+    role: 'Placement Engineer',
+    company: 'Costain Engineering & Construction Limited, SCS JV — HS2 project',
+    images: [
+      {
+        src: '/images/tunnel-site.jpg',
+        caption: 'Tunnel excavation and survey equipment on the HS2 site.',
+      },
+    ],
+  },
   {
     role: 'Site Engineer',
     company: 'AVIC KDN Airport Engineering Pvt. Ltd., Kathmandu',
@@ -175,7 +185,7 @@ function App() {
               </div>
             </div>
             <p className="hero-intro">
-              A Civil Engineer with over three years of experience in site supervision, technical design, and team leadership. I am currently completing an industrial placement on HS2 with Costain as part of my postgraduate Civil Engineering with Sustainability degree at the University of East London.
+              A highly skilled Civil Engineer with over three years of experience in site supervision, technical design, and team leadership. I am advancing my expertise through a postgraduate degree in Civil Engineering with Sustainability with Industrial Placement and undertaking my placement on HS2 with Costain (SCS JV).
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#contact">
@@ -223,7 +233,7 @@ function App() {
               A highly skilled Civil Engineer with over three years of diverse experience in site supervision, technical design, and team leadership. My proven track record includes successfully coordinating international teams and translating complex drawings into real-world projects using various engineering software.
             </p>
             <p>
-              I am currently completing an industrial placement on the HS2 project with Costain (SCS JV), applying my civil engineering knowledge to tunnel inspection, site coordination, and daily reporting while advancing my expertise in sustainable engineering.
+              I am currently advancing my expertise through a postgraduate degree in Civil Engineering with Sustainability with Industrial Placement. I am doing my industrial placement on HS2 under SCS JV with Costain.
             </p>
           </div>
         </section>
@@ -361,7 +371,7 @@ function App() {
             <SectionHeading eyebrow="08 / HOBBIES & INTERESTS" title="Teamwork beyond work." />
           </div>
           <p className="hobbies-copy">
-            I play football and futsal regularly, competing in local events and informal matches with my community team. Participating in team sports has helped me develop excellent teamwork, communication, and leadership skills, which I use in my professional life.
+            I play football and futsal regularly, competing in local events and informal matches with my community team. Participating in team sports has helped me develop excellent teamwork, communication, and leadership skills, which I utilise in my professional life.
           </p>
         </section>
 
@@ -370,7 +380,7 @@ function App() {
             <div>
               <span className="eyebrow">09 / CONTACT</span>
               <h2>Let&apos;s build something that lasts.</h2>
-              <p>I am currently completing an industrial placement on HS2 with Costain, bringing practical site experience and a focus on sustainable engineering.</p>
+              <p>I am doing my industrial placement on HS2 under SCS JV with Costain, bringing practical site experience and a focus on sustainable engineering.</p>
               <a className="button button-light" href="mailto:dipanadhikari30@gmail.com">
                 Email me <ArrowIcon />
               </a>
